@@ -1,5 +1,6 @@
 apiVersion: apps/v1
 kind: Deployment
+
 metadata:
   name: node-app
 
@@ -16,10 +17,9 @@ spec:
         app: node-app
 
     spec:
-    containers:
-        - name: node-app
-          image: k8s-node-app:latest
-          imagePullPolicy: Never 
-          
-           ports:
+      containers:
+      - name: node-app
+        image: k8s-node-app:latest
+        imagePullPolicy: Never
+        ports:
         - containerPort: 3000
