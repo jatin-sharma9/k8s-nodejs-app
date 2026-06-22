@@ -16,9 +16,10 @@ spec:
         app: node-app
 
     spec:
-      containers:
-      - name: node-app
-        image: node-app:latest
-
-        ports:
+    containers:
+        - name: node-app
+          image: k8s-node-app:latest
+          imagePullPolicy: Never 
+          
+           ports:
         - containerPort: 3000
